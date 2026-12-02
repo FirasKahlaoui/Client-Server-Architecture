@@ -1,0 +1,16 @@
+module BibliothequeApp {
+    struct LivreInfo {
+        string identifiant;
+        string titre;
+    };
+    typedef sequence<LivreInfo> ListeLivres;
+
+    exception ThemeInvalide {
+        string raison;
+    };
+
+    interface ServiceBibliotheque {
+        ListeLivres listerLivres();
+        ListeLivres rechercherParTheme(in string theme) raises (ThemeInvalide);
+    };
+};
