@@ -6,6 +6,9 @@
 *.toc
 *.aux
 *.class
+*.o
+bibliotheque_client
+bibliotheque_server
 
 .vscode/
 .idea/

@@ -17,7 +17,6 @@ import java.util.concurrent.RejectedExecutionException;
 
 import library.Bibliotheque;
 import library.GestionBibliotheque;
-import ex3.TraitementClientTCP;
 
 public class ServeurBibliothequeUDP {
   public static void main(String[] args) throws IOException {

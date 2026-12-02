@@ -44,7 +44,7 @@ public class TraitementClientTCP implements Runnable {
 
       LocalDateTime startTime = LocalDateTime.now();
       System.out.println(
-          "[ Start time: " + startTime + "Remote address: " + remote + ", Thread: " + thread + "] request : "
+          "[ Start time: " + startTime + ", Remote address: " + remote + ", Thread: " + thread + "] request : "
               + requete);
       attendreSimulation();
       String reponse = protocole.traiter(requete);
@@ -53,7 +53,7 @@ public class TraitementClientTCP implements Runnable {
       out.flush();
       LocalDateTime endTime = LocalDateTime.now();
       System.out.println(
-          "[ End time: " + endTime + "Remote address: " + remote + ", Thread: " + thread + "] request : " + requete);
+          "[ End time: " + endTime + ", Remote address: " + remote + ", Thread: " + thread + "] reponse : " + reponse);
 
     } catch (IOException | InterruptedException e) {
       System.err.println("Some error: " + e.getMessage());
